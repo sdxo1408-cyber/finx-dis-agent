@@ -1,0 +1,27 @@
+# ── Secrets & environment ─────────────────────────────────────────
+.env
+
+# ── Business data (private — never commit real sheets) ────────────
+sheets/
+custom_rates.json
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── macOS ─────────────────────────────────────────────────────────
+.DS_Store
+*.png
+Icon?
+
+# ── Project-specific non-essential files ──────────────────────────
+*.skill
+*.xlsx
